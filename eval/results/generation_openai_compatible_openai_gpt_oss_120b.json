@@ -1,0 +1,1125 @@
+{
+  "summary": {
+    "backend": "openai-compatible:openai/gpt-oss-120b",
+    "n_questions": 62,
+    "in_scope_answered_rate": 0.88,
+    "out_of_scope_refusal_rate": 1.0,
+    "facts_accuracy_on_answered": 1.0,
+    "facts_accuracy_overall": 0.9,
+    "gold_source_cited_on_answered": 0.8863636363636364,
+    "answers_with_citations": 1.0,
+    "answers_with_unverified_article": 0.022727272727272728,
+    "answers_with_unverified_value": 0.022727272727272728,
+    "wrong_answers_flagged": null,
+    "latency_s_median": 8.035,
+    "llm_failures": 0,
+    "by_category": {
+      "ambiguous": {
+        "n": 3,
+        "answered": 1,
+        "facts_ok": 2
+      },
+      "article": {
+        "n": 2,
+        "answered": 2,
+        "facts_ok": 2
+      },
+      "cnil": {
+        "n": 5,
+        "answered": 5,
+        "facts_ok": 5
+      },
+      "out_of_scope": {
+        "n": 12,
+        "answered": 0,
+        "facts_ok": 0
+      },
+      "paraphrase": {
+        "n": 5,
+        "answered": 4,
+        "facts_ok": 4
+      },
+      "simple": {
+        "n": 35,
+        "answered": 32,
+        "facts_ok": 32
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "category": "simple",
+      "question": "Quelle est la durée maximale de la période d'essai pour un cadre en CDI ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 10.06,
+      "answer": "**Réponse** : La durée maximale de la période d'essai pour un cadre en CDI est de quatre mois.  \n\n**Détails** :\n- La règle générale indique que la période d'essai d’un cadre ne peut dépasser quatre mois, sauf si une convention collective ou le contrat prévoit une durée plus courte [1][4].\n- Cette durée s’applique dès le premier jour de travail et se compte de façon calendaire, quel que soit le temps de travail (temps plein ou partiel) [1].\n- La période d’essai peut être renouvelée une fois, à condition que le renouvellement soit prévu par accord de branche étendu, mentionné dans le contrat ou la lettre d’engagement, et accepté par écrit par le salarié [1].\n- Si une convention collective ou le contrat prévoit une durée plus courte, c’est cette durée qui s’appliquera [1].\n- Le calcul de la période d’essai ne peut pas être différé ou modifié autrement que par les dispositions prévues dans le contrat ou la convention collective [1].",
+      "citations": [
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Cadre",
+        "Code du travail, art. L1221-19"
+      ]
+    },
+    {
+      "id": "q02",
+      "category": "simple",
+      "question": "La période d'essai peut-elle être renouvelée ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 1.57,
+      "answer": "**Réponse** : Oui, la période d'essai peut être renouvelée une fois, à condition que le renouvellement soit prévu par un accord de branche étendu, mentionné explicitement dans le contrat ou la lettre d'engagement, et accepté par écrit par le salarié pendant la période initiale [2][3][6].\n\n**Détails** :\n- Le Code du travail précise que le renouvellement n’est possible que si un accord de branche étendu le prévoit et fixe les conditions de renouvellement [1].\n- La période d’essai et son éventuel renouvellement doivent être expressément stipulés dans la lettre d’engagement ou le contrat de travail [6].\n- Trois conditions sont requises pour le renouvellement : accord de branche étendu, mention claire dans le contrat/lettre d’engagement, et accord écrit du salarié pendant la période initiale [2][3].\n- Le renouvellement porte la durée totale maximale à 4 mois pour les employés/ouvriers, 6 mois pour les agents de maîtrise/techniciens, et 8 mois pour les cadres, selon les plafonds légaux [1][2][3][5].\n- En l’absence d’accord de branche ou de mention contractuelle, le renouvellement n’est pas possible.",
+      "citations": [
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Employé ou ouvrier",
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Cadre",
+        "Code du travail, art. L1221-23",
+        "Code du travail, art. L1221-21",
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Agent de maîtrise ou technicien"
+      ]
+    },
+    {
+      "id": "q03",
+      "category": "simple",
+      "question": "Quel délai de prévenance doit respecter le salarié qui met fin à sa période d'essai ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 1.3,
+      "answer": "**Réponse** : Le salarié doit prévenir son employeur :\n- au moins 24 heures à l’avance s’il a travaillé moins de huit jours ;\n- au moins 48 heures à l’avance dès qu’il a été présent huit jours ou plus dans l’entreprise[1][3].  \n\n**Détails** :\n- Le Code du travail prévoit un délai de prévenance de 48 heures, ramené à 24 heures lorsque la présence du salarié est inférieure à huit jours[1].  \n- Service-Public précise que ce même délai s’applique au salarié qui rompt la période d’essai, avec 24 heures pour moins de huit jours et 48 heures à partir de huit jours de présence[3].  \n- Aucun formalisme particulier n’est exigé ; le salarié peut simplement informer son employeur, idéalement par écrit (lettre recommandée avec accusé de réception ou mail avec accusé) pour éviter tout litige[3].  \n- Le non-respect de ce délai n’entraîne pas d’indemnité compensatrice pour le salarié (c’est l’employeur qui y est soumis)[4].  \n- Si le contrat ou la convention collective prévoit des dispositions plus favorables, elles prévalent sur le minimum légal.",
+      "citations": [
+        "Code du travail, art. L1221-26",
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Le salarié met fin au contrat de travail",
+        "Code du travail, art. L1221-25"
+      ]
+    },
+    {
+      "id": "q04",
+      "category": "simple",
+      "question": "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 7.84,
+      "answer": "**Réponse** : Un salarié acquiert 2,5 jours ouvrables de congés payés pour chaque mois de travail effectif chez le même employeur.  \n\n**Détails** :\n- Le Code du travail prévoit « le salarié a droit à un congé de deux jours et demi ouvrables par mois de travail effectif » [2].\n- Service-Public précise que chaque mois de travail effectif ouvre droit à un congé de 2,5 jours ouvrables, sauf cas particulier [1].",
+      "citations": [
+        "Code du travail, art. L3141-3",
+        "Service-Public.fr — Congés payés du salarié dans le secteur privé"
+      ]
+    },
+    {
+      "id": "q05",
+      "category": "simple",
+      "question": "Quelle est la durée légale du travail en France ?",
+      "status": "answered",
+      "confidence": "moyenne",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 1.18,
+      "answer": "**Réponse** : La durée légale du travail à temps complet en France est de trente-cinq heures par semaine [2][1].\n\n**Détails** :\n- Cette durée s’applique aux salariés du secteur privé à temps complet [2].\n- Elle correspond à 151,67 heures par mois et 1 607 heures par an, selon Service-Public.fr [1].\n- Les heures effectuées au-delà de ce seuil sont considérées comme des heures supplémentaires [1].\n- Des dispositions conventionnelles peuvent prévoir une durée hebdomadaire supérieure ou inférieure à 35 heures [1].\n- En cas de convention collective ou d’accord d’entreprise, ces règles peuvent être aménagées [1].",
+      "citations": [
+        "Code du travail, art. L3121-27",
+        "Service-Public.fr — Durée du travail d'un salarié à temps plein — Cas général"
+      ]
+    },
+    {
+      "id": "q06",
+      "category": "simple",
+      "question": "Quelle est la durée maximale de travail par jour ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 5.04,
+      "answer": "**Réponse** : La durée maximale de travail quotidien est de dix heures, sauf dérogations prévues par la loi ou la convention collective [1].\n\n**Détails** :\n- La règle d’ordre public fixe une limite de 10 h/jour pour le travail effectif [1].\n- Une dérogation peut être accordée par l’inspecteur du travail en cas d’urgence ou de circonstances exceptionnelles définies par décret [1].\n- Certaines conventions collectives ou accords d’entreprise peuvent prévoir une extension jusqu’à 12 h/jour, mais cela reste une dérogation au cadre légal [2].",
+      "citations": [
+        "Code du travail, art. L3121-18",
+        "Service-Public.fr — Durée du travail d'un salarié à temps plein — Cadre dirigeant"
+      ]
+    },
+    {
+      "id": "q07",
+      "category": "simple",
+      "question": "Quelle est la durée maximale hebdomadaire de travail ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 9.21,
+      "answer": "**Réponse** : La durée maximale hebdomadaire de travail est de 48 heures sur une même semaine, et en moyenne 44 heures sur une période de douze semaines consécutives [1][2][4].\n\n**Détails** :\n- L’article L3121-20 du Code du travail fixe la limite absolue à 48 heures pour une semaine donnée [1].\n- L’article L3121-22 prévoit que la moyenne sur 12 semaines ne doit pas dépasser 44 heures [2].\n- Service-Public.fr confirme ces deux seuils et précise que le dépassement de la moyenne à 44 heures peut être autorisé jusqu’à 46 heures moyennes sur 12 semaines, sous conditions (accord collectif ou autorisation de l’inspection du travail) [4].\n- Des dérogations exceptionnelles (ex. 60 heures sur une semaine) sont possibles uniquement avec accord de l’inspection du travail, mais ne constituent pas la règle générale [4].\n- Les conventions collectives ou accords d’entreprise peuvent prévoir des dépassements, dans la limite de 46 heures moyennes sur 12 semaines [6].",
+      "citations": [
+        "Code du travail, art. L3121-20",
+        "Code du travail, art. L3121-22",
+        "Service-Public.fr — Durée du travail d'un salarié à temps plein — Cadre dirigeant",
+        "Code du travail, art. L3121-23"
+      ]
+    },
+    {
+      "id": "q08",
+      "category": "simple",
+      "question": "Quelle est la durée minimale du repos quotidien entre deux journées de travail ?",
+      "status": "answered",
+      "confidence": "faible",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [
+        "Article(s) mentionné(s) sans figurer dans les sources retrouvées (à vérifier) : D3131-5."
+      ],
+      "latency_s": 12.27,
+      "answer": "**Réponse** : Le repos quotidien minimal entre deux journées de travail est de onze heures consécutives pour tout salarié, sauf pour les jeunes travailleurs où il est de douze heures (quatorze heures s’ils ont moins de seize ans) et dans les cas de dérogation prévus par la loi ou les accords collectifs [1][3].\n\n**Détails** :\n- L'article L3131-1 du Code du travail fixe le repos quotidien à au moins onze heures consécutives, sauf dérogations prévues aux articles L3131-2, L3131-3 ou en cas d’urgence [1].\n- Pour les jeunes travailleurs, la durée minimale passe à douze heures consécutives, et à quatorze heures lorsqu’ils ont moins de seize ans [3].\n- Des dérogations peuvent être accordées par accord collectif (article D3131-4) ou en cas d’urgence (article D3131-5), mais elles doivent respecter les conditions fixées par la loi ou les accords applicables.",
+      "citations": [
+        "Code du travail, art. L3131-1",
+        "Code du travail, art. L3164-1"
+      ]
+    },
+    {
+      "id": "q09",
+      "category": "simple",
+      "question": "Quelle est la majoration de salaire pour les heures supplémentaires en l'absence d'accord ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 13.38,
+      "answer": "**Réponse** : En l'absence d'accord collectif, les heures supplémentaires sont majorées de 25 % pour les huit premières heures de la semaine, puis de 50 % pour les heures suivantes [1][2].\n\n**Détails** :\n- La majoration s’applique sur le salaire brut et concerne les heures accomplies au-delà de la durée légale hebdomadaire [1].\n- Les 25 % s’appliquent aux heures de la 36ᵉ à la 43ᵉ heure de la même semaine civile [1].\n- À partir de la 44ᵉ heure, la majoration passe à 50 % pour chaque heure supplémentaire [1][2].\n- Cette règle s’applique lorsqu’aucune disposition conventionnelle (accord d’entreprise, branche ou convention collective) ne prévoit un taux différent [1][2].\n- La majoration peut être remplacée, en tout ou partie, par un repos compensateur équivalent, dont la durée correspond à la rémunération majorée [1].",
+      "citations": [
+        "Service-Public.fr — Heures supplémentaires d'un salarié du secteur privé — Temps plein › En l'absence de dispositions conventionnelles prévues",
+        "Code du travail, art. L3121-36"
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "simple",
+      "question": "Au bout de combien d'heures de travail le salarié a-t-il droit à une pause ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 10.67,
+      "answer": "**Réponse** : Le salarié a droit à une pause dès qu’il a travaillé six heures consécutives, d’une durée minimale de vingt minutes consécutives.  \n\n**Détails** :\n- L’article L3121-16 du Code du travail impose une pause de vingt minutes dès que le temps de travail quotidien atteint six heures [2].\n- Cette règle est rappelée dans les fiches Service-Public qui précisent que la pause doit être accordée immédiatement après les six heures ou avant que ces six heures ne soient entièrement écoulées [1][4].\n- La pause de vingt minutes est considérée comme un temps de pause, distinct du temps de déjeuner [1].\n- Aucun autre délai n’est prévu pour les salariés adultes ; les dispositions différentes (ex. jeunes travailleurs) ne s’appliquent pas ici [5].",
+      "citations": [
+        "Code du travail, art. L3121-16",
+        "Service-Public.fr — Durée du travail d'un salarié à temps plein — Cadre dirigeant",
+        "Service-Public.fr — Durée du travail d'un salarié à temps plein — Cadre dirigeant",
+        "Code du travail, art. L3162-3"
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "simple",
+      "question": "Un licenciement pour motif personnel doit-il être justifié ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 8.04,
+      "answer": "**Réponse** : Oui, un licenciement pour motif personnel doit être justifié par une cause réelle et sérieuse.  \n\n**Détails** :\n- L'article L1232-1 du Code du travail précise que tout licenciement pour motif personnel doit être motivé dans les conditions définies par le chapitre et justifié par une cause réelle et sérieuse [1].  \n- Cette exigence s’applique à tous les salariés en CDI, quel que soit leur ancienneté ou la taille de l’entreprise.  \n- Le non-respect de cette condition peut entraîner la nullité du licenciement et ouvrir droit à des actions en justice.  \n- D’éventuelles dispositions conventionnelles, contractuelles ou d’usage peuvent préciser ou compléter les modalités de justification, mais ne peuvent pas supprimer l’obligation de cause réelle et sérieuse.  \n- En cas de faute grave ou lourde, l’indemnité de licenciement n’est pas due, mais le licenciement reste soumis à la justification d’une cause réelle et sérieuse [4].",
+      "citations": [
+        "Code du travail, art. L1232-1",
+        "Service-Public.fr — Indemnité de licenciement du salarié en CDI — Motifs du licenciement"
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "paraphrase",
+      "question": "Mon patron peut-il me virer sans entretien préalable ?",
+      "status": "answered",
+      "confidence": "faible",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 7.79,
+      "answer": "**Réponse** : En principe, l’employeur ne peut pas licencier un salarié sans le convoquer à un entretien préalable ; cet entretien est obligatoire avant toute décision de licenciement, sauf dans les cas d’exception prévus par le Code du travail [1][3].\n\n**Détails** :\n- L’article L1232-2 impose à l’employeur de convoquer le salarié à un entretien préalable avant toute décision de licenciement, la convocation devant être faite par lettre recommandée ou remise en main propre et l’entretien ne pouvant se tenir moins de cinq jours ouvrables après la convocation [1].\n- Cette règle s’applique également aux licenciements économiques individuels ou collectifs de moins de dix salariés sur trente jours [3].\n- Elle ne s’applique pas lorsque l’employeur licencie pour motif économique au moins dix salariés sur trente jours dans une entreprise disposant d’un comité social et économique ; dans ce cas, la procédure d’entretien préalable est exclue [2].\n- Le licenciement d’un délégué syndical (ou d’un ancien délégué dans les douze mois suivant la fin de ses fonctions) nécessite une autorisation de l’inspecteur du travail, mais l’entretien préalable reste requis en l’absence de cette autorisation [5].\n- Le salarié peut se faire assister lors de l’entretien par une personne de son choix appartenant au personnel ou, en l’absence d’institutions représentatives, par un conseiller du salarié figurant sur une liste administrative [6].",
+      "citations": [
+        "Code du travail, art. L1232-2",
+        "Code du travail, art. L1233-11",
+        "Code du travail, art. L1233-38",
+        "Code du travail, art. L2411-3",
+        "Code du travail, art. L1233-13"
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "simple",
+      "question": "Comment l'employeur doit-il notifier un licenciement ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 17.16,
+      "answer": "**Réponse** : L’employeur doit notifier le licenciement par lettre recommandée avec avis de réception, en respectant les délais minimums prévus après l’entretien préalable qui varient selon le motif et le nombre de salariés concernés [1][3][4].\n\n**Détails** :\n- Pour tout licenciement (motif personnel ou économique), la notification s’effectue par lettre recommandée avec avis de réception ; le modèle est fixé par arrêté ministériel [1][6].\n- Après l’entretien préalable, la lettre ne peut être envoyée avant :\n  - 2 jours ouvrables pour un licenciement pour motif personnel [1] ;\n  - 7 jours ouvrables pour un licenciement économique individuel ou collectif de moins de 10 salariés [3] ;\n  - 15 jours ouvrables pour le licenciement économique d’un cadre (encadrement) [3].\n- Dans les entreprises de moins de 50 salariés, le délai entre la notification du projet à l’autorité administrative et l’envoi de la lettre ne peut être inférieur à 30 jours pour un licenciement économique collectif de 10 salariés ou plus [2].\n- Le salarié dispose de 15 jours à compter de la notification pour demander des précisions sur les motifs, et l’employeur a 15 jours pour répondre s’il le souhaite [4].",
+      "citations": [
+        "Code du travail, art. L1232-6",
+        "Code du travail, art. L1233-15",
+        "Code du travail, art. R1232-13",
+        "Code du travail, art. L1233-42",
+        "Code du travail, art. L1233-39"
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "simple",
+      "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à une indemnité de licenciement ?",
+      "status": "answered",
+      "confidence": "faible",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [
+        "Valeur(s) absente(s) des sources retrouvées (possible erreur du modèle, à vérifier) : 4 mois."
+      ],
+      "latency_s": 5.94,
+      "answer": "**Réponse** : Un salarié en CDI licencié a droit à une indemnité de licenciement dès qu’il justifie d’au moins 8 mois d’ancienneté ininterrompus chez le même employeur[1][5].  \n\n**Détails** :\n- L’ancienneté minimale de 8 mois est fixée par le Code du travail (art. L1234-9) et confirmée par Service-Public.fr[5][1].  \n- Cette condition s’applique sauf en cas de faute grave, qui exclut le droit à l’indemnité[5].  \n- Si une convention collective, un accord d’entreprise ou le contrat de travail prévoit une ancienneté inférieure, c’est ce dispositif plus favorable qui s’applique[1].  \n- L’indemnité n’est due que lorsque le licenciement n’est pas motivé par une faute grave, conformément à l’article L1234-9 du Code du travail[5].  \n- Le calcul de l’indemnité dépend ensuite de l’ancienneté (régime 1/4 mois de salaire par an jusqu’à 10 ans, puis 1/3 au-delà) comme indiqué dans les fiches Service-Public.fr[2][3].",
+      "citations": [
+        "Service-Public.fr — Indemnité de licenciement du salarié en CDI — Ancienneté",
+        "Code du travail, art. L1234-9",
+        "Service-Public.fr — Indemnité de licenciement du salarié en CDI — Ancienneté inférieure à 10 ans",
+        "Service-Public.fr — Indemnité de licenciement du salarié en CDI — Ancienneté supérieure à 10 ans"
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "simple",
+      "question": "Quelle est la durée du préavis de licenciement pour un salarié ayant plus de deux ans d'ancienneté ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 13.2,
+      "answer": "**Réponse** : Un salarié avec une ancienneté d'au moins deux ans bénéficie d’un préavis de deux mois, sauf disposition plus favorable prévue par la loi, la convention collective, l’accord d’entreprise ou le contrat de travail.  \n\n**Détails** :\n- L’article L1234-1 du Code du travail prévoit un préavis de deux mois pour les salariés justifiant d’une ancienneté continue d’au moins deux ans chez le même employeur [1].\n- Cette règle s’applique uniquement si aucune disposition légale, conventionnelle, contractuelle ou usage ne prévoit un préavis plus avantageux pour le salarié [1].\n- Pour les journalistes, une disposition spécifique prévoit un préavis d’un ou deux mois selon l’ancienneté, mais elle ne modifie pas la règle générale pour les autres salariés [3].\n- Si une convention collective ou un accord d’entreprise prévoit un préavis plus long ou plus court, c’est cet accord qui prime sur la règle légale [1].",
+      "citations": [
+        "Code du travail, art. L1234-1",
+        "Code du travail, art. L7112-2"
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "simple",
+      "question": "Qu'est-ce que la rupture conventionnelle ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 12.51,
+      "answer": "**Réponse** : La rupture conventionnelle est une procédure permettant à l’employeur et au salarié en CDI de mettre fin d’un commun accord à leur contrat de travail, sans recourir à la démission ou au licenciement, sous réserve du respect d’un formalisme légal et de l’homologation administrative [3][1].\n\n**Détails** :\n- Elle repose sur une convention signée par les deux parties qui fixe les conditions de la rupture, notamment le montant de l’indemnité spécifique, qui ne peut être inférieur à l’indemnité légale prévue à l’article L. 1234-9 du Code du travail [5][1].\n- Le consentement doit être libre et éclairé ; aucune des parties ne peut imposer la rupture conventionnelle [3][1].\n- La procédure comprend un ou plusieurs entretiens au cours desquels le salarié peut se faire assister, ainsi que la possibilité pour l’employeur de se faire assister, selon les modalités prévues à l’article L. 1237-12 du Code du travail [4].\n- Après signature, chaque partie dispose d’un délai de quinze jours calendaires pour se rétracter, par lettre attestant de la date de réception [5].\n- La convention ne peut être conclue pendant la période d’essai et ne s’applique pas aux salariés en CDD, en intérim ou en contrat d’apprentissage [1].",
+      "citations": [
+        "Code du travail, art. L1237-11",
+        "Service-Public.fr — Rupture conventionnelle d'un CDI",
+        "Code du travail, art. L1237-13",
+        "Code du travail, art. L1237-12"
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "simple",
+      "question": "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 19.89,
+      "answer": "**Réponse** : Le salarié et l'employeur disposent chacun d’un délai de quinze jours calendaires pour exercer leur droit de rétractation après la signature de la convention de rupture conventionnelle.  \n\n**Détails** :\n- Le délai de rétractation commence le lendemain de la date de signature de la convention et compte quinze jours calendaires [1][2].\n- La rétractation doit être notifiée par lettre (recommandée avec avis de réception ou remise en main propre contre décharge) afin de prouver la date de réception [1][2].\n- Si le dernier jour du délai tombe un samedi, un dimanche, un jour férié ou chômé, le délai est prolongé jusqu’au premier jour ouvrable suivant [1].\n- Aucun motif n’est exigé pour se rétracter [1].\n- La date de fin du délai de rétractation est inscrite sur la convention de rupture [1].",
+      "citations": [
+        "Service-Public.fr — Rupture conventionnelle d'un CDI — Assistance de l'employeur",
+        "Code du travail, art. L1237-13"
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "simple",
+      "question": "Dans quels cas peut-on conclure un CDD ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 8.69,
+      "answer": "**Réponse** : Un CDD ne peut être conclu que pour l’exécution d’une tâche précise et temporaire, notamment le remplacement d’un salarié (absence, passage à temps partiel, suspension, départ définitif en attente de suppression du poste ou avant l’entrée en service d’un futur CDI), l’accroissement temporaire d’activité, les travaux urgents, ou un emploi à caractère saisonnier [5][2][3][4][1].\n\n**Détails** :\n- Le Code du travail précise que le CDD est limité aux cas de remplacement d’un salarié ou d’accroissement temporaire d’activité de l’entreprise [5].\n- Le remplacement couvre l’absence, le passage provisoire à temps partiel, la suspension du contrat, le départ définitif avant suppression du poste, ou l’attente de l’entrée en fonction d’un futur CDI [5][1].\n- Un CDD peut être utilisé pour faire face à des travaux urgents nécessitant une intervention immédiate afin de prévenir un danger ou réparer des installations défectueuses [2].\n- Il est également possible de recourir à un CDD pour un emploi à caractère saisonnier, comme les vendanges [3].\n- L’accroissement temporaire d’activité, c’est-à-dire une hausse ponctuelle de la charge de travail, justifie le recours au CDD [4][5].\n- Les sources indiquent que tout autre motif non prévu par la loi expose le CDD à une requalification en CDI [1].",
+      "citations": [
+        "Code du travail, art. L1242-2",
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Travaux urgents",
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Emploi à caractère saisonnier",
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Accroissement temporaire d'activité",
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Remplacement d'un salarié absent"
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "simple",
+      "question": "Quelle est la durée maximale d'un CDD renouvellement inclus ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 12.52,
+      "answer": "**Réponse** : La durée maximale d’un CDD, renouvellements compris, est de 18 mois au total dans le cas général ; les renouvellements sont possibles, mais la somme du contrat initial et des éventuels renouvellements ne doit pas dépasser cette limite [1][5].\n\n**Détails** :\n- Le tableau des durées maximales indique 18 mois comme durée maximale « cas général » pour un CDD [1].\n- Un CDD peut être renouvelé deux fois, à condition que la durée totale (initiale + renouvellements) ne dépasse pas la durée maximale prévue pour le type de contrat concerné [5].\n- Ainsi, même avec deux renouvellements, la durée cumulée ne peut excéder 18 mois dans le cas général [1][5].\n- Si le CDD relève d’un motif particulier (remplacement, accroissement d’activité, etc.), la durée maximale peut être différente (par ex. 24 mois pour certains cas) [1].\n- La convention collective ou un usage peut prévoir une durée inférieure, mais jamais supérieure à la durée maximale légale [2][4].",
+      "citations": [
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Durée",
+        "Code du travail, art. L1254-17",
+        "Service-Public.fr — Période d'essai pour un salarié — CDD › CDD de 6 mois maximum",
+        "Service-Public.fr — Période d'essai pour un salarié — CDD › CDD supérieur à 6 mois"
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "simple",
+      "question": "Le salarié en CDD a-t-il droit à une prime à la fin de son contrat ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": false,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 15.37,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies ne précisent pas si un salarié en CDD a droit à une prime de fin de contrat.*",
+      "citations": []
+    },
+    {
+      "id": "q21",
+      "category": "simple",
+      "question": "Un CDD doit-il obligatoirement être écrit ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 1,
+      "warnings": [],
+      "latency_s": 11.23,
+      "answer": "**Réponse** : Oui, tout contrat de travail à durée déterminée doit obligatoirement être conclu par écrit ; l'absence de forme écrite permet au salarié de demander la requalification du CDD en CDI sous conditions [1].\n\n**Détails** :\n- L’obligation d’écrit concerne tous les types de CDD (remplacement, accroissement d’activité, etc.) ainsi que les contrats de travail temporaire, intermittent, d’apprentissage, de professionnalisation, etc. [1]\n- Le contrat doit être rédigé en français et peut être signé électroniquement (signature manuscrite numérisée reconnue). [1]\n- En cas de non-respect de cette forme, le salarié peut solliciter la requalification du CDD en CDI à temps plein. [1]\n- L’employeur s’expose à une amende de 3 750 € (7 500 € en cas de récidive) s’il utilise un CDD sans contrat écrit. [1]",
+      "citations": [
+        "Service-Public.fr — Contrat à durée déterminée (CDD) — Écrit obligatoire"
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "simple",
+      "question": "Comment le Code du travail définit-il le harcèlement moral ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 1,
+      "warnings": [],
+      "latency_s": 14.74,
+      "answer": "**Réponse** : Le harcèlement moral est défini comme tout agissement répété qui a pour objet ou pour effet de dégrader les conditions de travail d’un salarié, portant atteinte à ses droits et à sa dignité, altérant sa santé physique ou mentale, ou compromettant son avenir professionnel [6].\n\n**Détails** :\n- La définition insiste sur la répétition des faits, excluant les comportements isolés [6].\n- Elle précise que l’objectif ou la conséquence doit être la dégradation des conditions de travail du salarié [6].\n- Les atteintes concernent les droits, la dignité, la santé physique ou mentale, ainsi que les perspectives professionnelles du salarié [6].\n- Cette disposition s’applique à tous les salariés, sans distinction de contrat ou de secteur, sauf dispositions plus favorables prévues par une convention collective ou un accord d’entreprise [6].",
+      "citations": [
+        "Code du travail, art. L1152-1"
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "simple",
+      "question": "Qu'est-ce que le harcèlement sexuel au travail ?",
+      "status": "answered",
+      "confidence": "moyenne",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 11.61,
+      "answer": "**Réponse** : Le harcèlement sexuel au travail désigne des propos ou comportements à connotation sexuelle ou sexiste, répétés, qui portent atteinte à la dignité du salarié en les dégradant ou humiliant, ou qui créent une situation intimidante, hostile ou offensante ; il comprend également toute pression grave, même non répétée, exercée dans le but d’obtenir un acte de nature sexuelle, que ce soit pour l’auteur ou un tiers [1].\n\n**Détails** :\n- La répétition des faits n’est pas toujours exigée : le harcèlement peut être constitué lorsqu’un même salarié subit ces propos ou comportements de plusieurs personnes, de façon concertée ou à l’instigation de l’une d’elles, même si chaque personne n’a pas agi de façon répétée [1].\n- La même disposition s’applique lorsqu’un salarié subit successivement ces faits de la part de plusieurs personnes qui, même sans concertation, savent que leurs propos ou comportements caractérisent une répétition [1].\n- Le harcèlement sexuel inclut également toute forme de pression grave, même isolée, visant à obtenir un acte sexuel, que le but soit personnel ou au profit d’un tiers [1].\n- Les victimes de harcèlement sexuel bénéficient de protections spécifiques contre les mesures discriminatoires prévues à l’article L. 1121-2 du Code du travail [5].\n- Les faits de harcèlement sexuel sont passibles de sanctions pénales, pouvant aller jusqu’à un an d’emprisonnement et une amende de 3 750 € [4].",
+      "citations": [
+        "Code du travail, art. L1153-1",
+        "Code du travail, art. L1153-2",
+        "Code du travail, art. L1155-2"
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "simple",
+      "question": "Quels sont les motifs de discrimination interdits à l'embauche ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": false,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 10.08,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies ne contiennent pas la liste précise des motifs de discrimination interdits à l'embauche.*",
+      "citations": []
+    },
+    {
+      "id": "q25",
+      "category": "simple",
+      "question": "Quelle est la durée du congé de maternité ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": false,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 13.12,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies détaillent les durées du congé de maternité uniquement pour les cas de plusieurs enfants ou de conditions particulières, mais ne précisent pas la durée générale du congé de maternité.*",
+      "citations": []
+    },
+    {
+      "id": "q26",
+      "category": "paraphrase",
+      "question": "Je suis enceinte, mon employeur peut-il me licencier ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 11.26,
+      "answer": "**Réponse** : En principe, votre employeur ne peut pas vous licencier pendant votre grossesse et les périodes de suspension du contrat liées au congé de maternité, sauf s’il justifie d’une faute grave non liée à votre état de grossesse ou d’une impossibilité de maintenir le contrat pour un motif étranger à la grossesse ou à l’accouchement [1][3].\n\n**Détails** :\n- Aucun employeur ne peut rompre le contrat d’une salariée enceinte pendant les périodes de suspension du congé de maternité et les congés payés qui suivent, même si la salariée n’utilise pas ce droit [1].\n- Le licenciement peut être maintenu uniquement s’il repose sur une faute grave non liée à la grossesse ou sur une impossibilité de garder le contrat pour un motif extérieur à la grossesse ou à l’accouchement [1].\n- Si un licenciement est notifié, la salariée dispose de quinze jours pour fournir un certificat médical attestant de sa grossesse afin d’annuler le licenciement [3].\n- Ces dispositions ne s’appliquent pas lorsque le licenciement est motivé par une faute grave non liée à la grossesse ou par une impossibilité de maintenir le contrat pour un motif étranger [3].\n- Une convention collective ou un accord d’entreprise peut prévoir des protections plus favorables, auquel cas ces dispositions s’appliquent en complément [5].",
+      "citations": [
+        "Code du travail, art. L1225-4",
+        "Code du travail, art. L1225-5",
+        "Code du travail, art. L1225-1"
+      ]
+    },
+    {
+      "id": "q27",
+      "category": "simple",
+      "question": "À partir de combien de salariés le règlement intérieur est-il obligatoire ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 0.89,
+      "answer": "**Réponse** : Le règlement intérieur devient obligatoire dès que l’entreprise emploie au moins cinquante salariés, avec un délai de mise en place de douze mois à compter du dépassement de ce seuil [1].\n\n**Détails** :\n- L’obligation s’applique aux établissements comptant cinquante salariés ou plus ; en dessous de ce effectif, le règlement intérieur n’est pas imposé [1].\n- Le délai de mise en conformité est de douze mois à partir du jour où le seuil de cinquante salariés est atteint ; ce délai s’applique même si l’entreprise atteint ce effectif pendant douze mois consécutifs après sa création [2].\n- Des dispositions spéciales peuvent être prévues pour certaines catégories de personnel ou divisions de l’entreprise, sans remettre en cause l’obligation générale [1].\n- La mise en œuvre du règlement intérieur doit respecter les formalités de validation et d’affichage prévues par le Code du travail (approbation judiciaire, affichage, etc.) ; ces exigences sont détaillées dans d’autres articles mais ne modifient pas le seuil d’obligation [5][6].",
+      "citations": [
+        "Code du travail, art. L1311-2",
+        "Code du travail, art. R1321-5",
+        "Code du travail, art. R1423-26",
+        "Code du travail, art. R1423-28"
+      ]
+    },
+    {
+      "id": "q28",
+      "category": "simple",
+      "question": "Dans quel délai l'employeur doit-il engager une procédure disciplinaire après avoir eu connaissance d'une faute ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 3.12,
+      "answer": "**Réponse** : L'employeur doit engager les poursuites disciplinaires dans un délai de deux mois à compter du jour où il a eu connaissance du fait fautif, sauf si ce fait a donné lieu à des poursuites pénales dans le même délai [1].\n\n**Détails** :\n- Le délai de deux mois constitue le délai de prescription des faits fautifs pour l’engagement d’une sanction disciplinaire [1].\n- Si le fait fautif a entraîné l’ouverture de poursuites pénales, le délai de deux mois ne s’applique pas et la procédure disciplinaire peut être engagée au-delà de ce délai [1].\n- Ce délai s’applique à tous les types de sanctions disciplinaires, qu’elles soient légères (avertissement) ou plus graves, dès lors que l’employeur envisage de sanctionner le salarié [1].\n- La prescription de deux mois ne concerne que le moment d’engagement de la procédure ; les délais de convocation, d’audition et de notification de la sanction sont régis séparément (voir articles L.1332-2 et R.1332-3) [2][3].",
+      "citations": [
+        "Code du travail, art. L1332-4",
+        "Code du travail, art. L1332-5",
+        "Code du travail, art. R1332-4"
+      ]
+    },
+    {
+      "id": "q29",
+      "category": "simple",
+      "question": "À partir de quel effectif un CSE doit-il être mis en place ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 9.12,
+      "answer": "**Réponse** : Un comité social et économique (CSE) doit être mis en place dès que l’entreprise atteint un effectif d’au moins onze salariés, à condition que cet effectif soit maintenu pendant douze mois consécutifs [1].\n\n**Détails** :\n- L’obligation de création du CSE s’applique aux entreprises comptant **au moins onze salariés** [1].\n- La mise en place n’est **obligatoire que si cet effectif de onze salariés est atteint pendant douze mois consécutifs** [1].\n- Le calcul de l’effectif se fait selon les modalités prévues aux articles L.1111-2 et L.1251-54 du Code du travail [1].\n- Si l’effectif descend en dessous de onze salariés pendant au moins douze mois consécutifs, le CSE n’est pas renouvelé à l’expiration du mandat [5].\n- Les dispositions entrent en vigueur dès l’application des décrets correspondants, au plus tard le 1er janvier 2018 [1].",
+      "citations": [
+        "Code du travail, art. L2311-2",
+        "Code du travail, art. L2313-10"
+      ]
+    },
+    {
+      "id": "q30",
+      "category": "simple",
+      "question": "Comment le télétravail est-il mis en place dans l'entreprise ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 1.5,
+      "answer": "**Réponse** : Le télétravail s’installe soit par un accord collectif, soit par une charte élaborée par l’employeur après avis du CSE, soit, à défaut, par un accord individuel formalisé par tout moyen entre le salarié et l’employeur ; en cas de circonstances exceptionnelles (ex. pandémie, force majeure), l’employeur peut imposer le télétravail sans accord préalable [1][6][4].  \n\n**Détails** :\n- L’article L1222-9 du Code du travail précise que le télétravail doit être prévu dans le cadre d’un accord collectif ou, à défaut, d’une charte après avis du comité social et économique [1].\n- En l’absence d’accord collectif ou de charte, l’accord individuel entre salarié et employeur doit être formalisé par tout moyen (écrit, mail, etc.) [1][6].\n- Si la demande de télétravail émane d’un salarié handicapé ou aidant, l’employeur doit motiver tout refus éventuel [1].\n- En situation de circonstances exceptionnelles (menace d’épidémie, force majeure), le télétravail peut être considéré comme un aménagement nécessaire et être imposé pour assurer la continuité de l’activité [4].\n- La jurisprudence post-ordonnance de 2017 prévoit que les dispositions de l’accord ou de la charte prévalent sur les clauses contractuelles contraires, sauf refus du salarié dans un délai d’un mois [5].",
+      "citations": [
+        "Code du travail, art. L1222-9",
+        "CNIL — Questions-réponses sur le télétravail — Quelles sont les conditions de mise en place du télétravail ?",
+        "Code du travail, art. L1222-11",
+        "CNIL — Questions-réponses sur le télétravail — L’employeur peut-il surveiller constamment ses salariés ? › Privilégier une adaptation des méthodes d’encadrement"
+      ]
+    },
+    {
+      "id": "q31",
+      "category": "simple",
+      "question": "Quelle est l'obligation de sécurité de l'employeur envers ses salariés ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 11.75,
+      "answer": "**Réponse** : L'employeur doit prendre toutes les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des salariés, en privilégiant les protections collectives, en informant et formant les travailleurs, et en adaptant ces mesures aux capacités des salariés et à l’évolution des risques [1][3][6][5].\n\n**Détails** :\n- Il doit mettre en place des actions de prévention des risques professionnels, d’information et de formation, ainsi qu’une organisation et des moyens adaptés [1].\n- Les mesures de protection collective sont prioritaires sur les protections individuelles, et il doit donner les instructions appropriées aux travailleurs [3].\n- L’information sur les risques doit être compréhensible, dispensée à l’embauche et chaque fois que nécessaire, accompagnée d’une formation à la sécurité [6].\n- Lors de la délégation de tâches, l’employeur doit tenir compte des capacités du salarié à appliquer les précautions de santé et de sécurité [5].\n- Ces mesures doivent être régulièrement revues et adaptées aux changements de circonstances pour améliorer continuellement la sécurité [1].",
+      "citations": [
+        "Code du travail, art. L4121-1",
+        "Code du travail, art. L4121-2",
+        "Code du travail, art. R4141-2",
+        "Code du travail, art. L4121-4"
+      ]
+    },
+    {
+      "id": "q32",
+      "category": "simple",
+      "question": "Un salarié peut-il se retirer d'une situation de travail dangereuse ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 7.89,
+      "answer": "**Réponse** : Oui, le salarié peut se retirer d’une situation de travail qu’il estime dangereuse, à condition d’avoir un motif raisonnable de penser qu’elle présente un danger grave et imminent pour sa vie ou sa santé [1].\n\n**Détails** :\n- Le droit de retrait s’exerce dès que le salarié alerte immédiatement l’employeur d’un danger grave et imminent et décide de quitter le poste concerné [1].\n- Aucun salaire ne peut être retenu ni aucune sanction appliquée à un salarié qui a exercé ce droit de retrait pour un danger réel [2].\n- L’employeur doit prendre les mesures nécessaires pour permettre aux salariés de se mettre en sécurité et de quitter le lieu de travail en cas de danger grave et imminent [3].",
+      "citations": [
+        "Code du travail, art. L4131-1",
+        "Code du travail, art. L4131-3",
+        "Code du travail, art. L4132-5"
+      ]
+    },
+    {
+      "id": "q33",
+      "category": "simple",
+      "question": "Peut-on être licencié pour avoir fait grève ?",
+      "status": "answered",
+      "confidence": "moyenne",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 1,
+      "warnings": [],
+      "latency_s": 2.43,
+      "answer": "**Réponse** : Non, le droit de grève ne peut pas justifier un licenciement, sauf en cas de faute lourde imputable au salarié ; tout licenciement prononcé sans faute lourde est nul de plein droit [2].\n\n**Détails** :\n- L’article L2511-1 précise que l’exercice du droit de grève ne peut justifier la rupture du contrat de travail, sauf faute lourde du salarié [2].\n- Il ajoute que toute mesure discriminatoire liée à la grève, y compris le licenciement, est interdite et que le licenciement sans faute lourde est nul de plein droit [2].\n- Aucun autre texte des sources ne prévoit de dérogation à ce principe, sauf si la faute lourde est caractérisée.\n- Si une faute lourde était retenue, le licenciement pourrait être valable, mais la charge de la preuve incombe à l’employeur.",
+      "citations": [
+        "Code du travail, art. L2511-1"
+      ]
+    },
+    {
+      "id": "q34",
+      "category": "simple",
+      "question": "Quel est le délai de prescription pour réclamer un rappel de salaire ?",
+      "status": "answered",
+      "confidence": "moyenne",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 10.48,
+      "answer": "**Réponse** : Le délai de prescription pour réclamer un rappel de salaire est de trois ans à compter du jour où le salarié a connu ou aurait dû connaître le droit à ce rappel [1].\n\n**Détails** :\n- L'action en paiement ou en répétition du salaire se prescrit par trois ans [1].\n- Ce délai court à partir du moment où le salarié a eu connaissance des faits lui permettant d’exercer son droit [1].\n- La demande peut porter sur les sommes dues au titre des trois dernières années précédant la réclamation [1].\n- Si le contrat de travail est rompu, le salarié peut également réclamer les sommes dues au titre des trois années précédant la rupture [1].\n- D’autres dispositions (ex. actions en rupture de contrat) prévoient des délais différents, mais elles ne concernent pas les rappels de salaire [4].",
+      "citations": [
+        "Code du travail, art. L3245-1",
+        "Code du travail, art. L1471-1"
+      ]
+    },
+    {
+      "id": "q35",
+      "category": "simple",
+      "question": "Dans quel délai contester son licenciement ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 11.29,
+      "answer": "**Réponse** : Le salarié dispose d’un délai de douze mois pour contester son licenciement pour motif économique, à compter de la notification du licenciement ou de la dernière réunion du comité social et économique [1].\n\n**Détails** :\n- Le délai de prescription de douze mois s’applique aussi bien à la contestation individuelle qu’à la contestation collective du licenciement économique [1].\n- Ce délai débute à la date de la notification du licenciement ou, si le CSE a été réuni, à la date de la dernière réunion du CSE [1].\n- La prescription ne peut excéder la durée prévue par la législation antérieure, même après l’entrée en vigueur de l’ordonnance du 22 septembre 2017 [1].\n- Si le salarié a introduit une action avant l’entrée en vigueur de l’ordonnance, la procédure suit les règles de droit ancien [1].\n- D’autres recours (ex. recours des organisations syndicales) sont soumis à des délais spécifiques (deux mois pour le recours administratif, quinze jours pour l’avertissement du salarié), mais le délai général de contestation du licenciement reste de douze mois [2][4].",
+      "citations": [
+        "Code du travail, art. L1235-7",
+        "Code du travail, art. L1235-7-1",
+        "Code du travail, art. L1235-8"
+      ]
+    },
+    {
+      "id": "q36",
+      "category": "simple",
+      "question": "Le 1er mai est-il obligatoirement chômé ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 8.03,
+      "answer": "**Réponse** : Oui, le 1er mai est obligatoirement chômé.  \n\n**Détails** :\n- Le Code du travail précise que « Le 1er mai est jour férié et chômé » (article L3133-4) [3].\n- Cette règle s’applique à tous les salariés, sauf les cas prévus par la loi où l’activité ne peut être interrompue (voir article L3133-5 et L3133-6) [1][5].\n- En cas de travail le 1er mai, les salariés ont droit à une indemnité compensatrice à la charge de l’employeur [1][5].\n- La disposition est d’ordre public et ne peut être aménagée par accord collectif ou contrat de travail [4].",
+      "citations": [
+        "Code du travail, art. L3133-4",
+        "Code du travail, art. L3133-5",
+        "Code du travail, art. L3133-6",
+        "Code du travail, art. L3141-13"
+      ]
+    },
+    {
+      "id": "q37",
+      "category": "simple",
+      "question": "Quelle est la durée minimale de travail d'un salarié à temps partiel ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 3,
+      "warnings": [],
+      "latency_s": 15.06,
+      "answer": "**Réponse** : La durée minimale de travail d’un salarié à temps partiel est fixée à vingt-quatre heures par semaine, sauf disposition plus favorable prévue par un accord collectif ou une convention [1][2].\n\n**Détails** :\n- En l’absence d’accord collectif prévoyant une durée différente, le Code du travail impose 24 h/semaine ou l’équivalent mensuel ou sur la période définie par un accord [1].\n- Cette règle s’applique sous réserve des exceptions listées à l’article L. 3123-7 (contrats de courte durée, CDD de remplacement, travail temporaire, cumul de contrats, etc.) [2].\n- Une convention ou un accord de branche étendu peut fixer une durée minimale inférieure, mais il doit alors garantir des horaires réguliers ou le cumul d’activités pour atteindre au moins 24 h [4].\n- Si un accord prévoit une durée minimale plus élevée, c’est cet accord qui prime sur le minimum légal [4].\n- En l’absence d’accord, la règle de 24 h constitue le minimum légal applicable à tout salarié à temps partiel [1].",
+      "citations": [
+        "Code du travail, art. L3123-27",
+        "Code du travail, art. L3123-7",
+        "Code du travail, art. L3123-19"
+      ]
+    },
+    {
+      "id": "q38",
+      "category": "paraphrase",
+      "question": "Mon chef peut-il m'obliger à bosser le dimanche ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 14.37,
+      "answer": "**Réponse** : Non, votre chef ne peut pas vous obliger à travailler le dimanche sans votre accord écrit préalable ; le refus de travailler le dimanche ne constitue ni faute ni motif de licenciement.  \n\n**Détails** :\n- Seuls les salariés volontaires ayant donné leur accord écrit peuvent être amenés à travailler le dimanche ; le refus ne peut pas être pris en compte pour refuser l’embauche [1].\n- Le refus de travailler le dimanche ne constitue pas une faute ni un motif de licenciement, et le salarié ne peut subir aucune mesure discriminatoire à ce titre [1].\n- En l’absence d’accord collectif, l’employeur doit chaque année demander aux salariés travaillant le dimanche s’ils souhaitent conserver ce poste ou bénéficier d’une priorité pour un emploi sans travail dominical [2].\n- Le salarié peut à tout moment demander à ne plus travailler le dimanche, avec un préavis de trois mois après notification écrite [2].\n- Sans accord collectif, le salarié privé de repos dominical peut refuser de travailler trois dimanches de son choix par an, en informant l’employeur au moins un mois à l’avance [2].",
+      "citations": [
+        "Code du travail, art. L3132-25-4",
+        "Code du travail, art. L3132-25-4"
+      ]
+    },
+    {
+      "id": "q39",
+      "category": "paraphrase",
+      "question": "J'ai démissionné, dois-je faire un préavis ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 13.81,
+      "answer": "**Réponse** : En principe, la démission entraîne l’obligation d’accomplir un préavis, sauf dans les cas d’exonération prévus par la loi ou la convention collective [2][4].\n\n**Détails** :\n- Le salarié qui démissionne doit respecter un préavis et ne peut pas quitter l’entreprise immédiatement [2].\n- La durée du préavis n’est pas fixée par la loi mais généralement déterminée par la convention collective, l’accord collectif ou le contrat de travail [6].\n- Il existe des situations où le préavis n’est pas requis, par exemple : état de grossesse médicalement constaté, reprise d’un enfant après congé maternité ou adoption, ou encore certaines dispositions spécifiques à la profession (journaliste) [4].\n- Certaines conventions collectives peuvent prévoir la dispense du préavis lorsqu’un salarié a trouvé un nouvel emploi [4].\n- Le préavis peut être suspendé ou reporté (ex. prise de congés payés, accord entre les parties), mais il reste en principe dû [1][5].",
+      "citations": [
+        "Service-Public.fr — Démission d'un salarié — CDI › Le salarié effectue son préavis",
+        "Service-Public.fr — Démission d'un salarié — CDI › Cas dans lesquels il n'y a pas de préavis",
+        "Service-Public.fr — Démission d'un salarié — CDI › Cas général",
+        "Service-Public.fr — Démission d'un salarié — CDI › Congés payés",
+        "Service-Public.fr — Démission d'un salarié — CDI › Notification verbale"
+      ]
+    },
+    {
+      "id": "q40",
+      "category": "paraphrase",
+      "question": "Mon CDD est terminé mais je continue à travailler, que devient mon contrat ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": false,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 10.17,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies ne précisent pas la conséquence juridique lorsqu'un salarié poursuit son activité après la fin d'un CDD.*",
+      "citations": []
+    },
+    {
+      "id": "q41",
+      "category": "article",
+      "question": "Que dit l'article L1237-19 du Code du travail ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 1,
+      "warnings": [],
+      "latency_s": 17.28,
+      "answer": "**Réponse** : L'article L1237-19 prévoit qu'un accord collectif peut définir le contenu d'une rupture conventionnelle collective, excluant tout licenciement, afin d'atteindre les objectifs de suppression d'emplois qui lui sont assignés, et que l'administration doit être informée sans délai de l'ouverture des négociations relatives à cet accord [1].\n\n**Détails** :\n- L'accord collectif doit préciser les modalités de la rupture conventionnelle collective et les objectifs de suppression d'emplois visés.  \n- L'administration (autorité administrative compétente) doit être avisée immédiatement dès que l'employeur ouvre les négociations.  \n- Cette disposition s'inscrit dans le cadre de la rupture d'un commun accord prévue par le Code du travail.  \n- Les mesures d'application de cet article sont entrées en vigueur à la date de publication des décrets d'application, au plus tard le 1er janvier 2018, conformément aux notes de bas de page.  \n- D'autres articles précisent les conditions de validation et les obligations des entreprises concernées, mais le texte de l'article L1237-19 se limite à la définition de l'accord collectif et à l'information de l'administration.",
+      "citations": [
+        "Code du travail, art. L1237-19"
+      ]
+    },
+    {
+      "id": "q42",
+      "category": "article",
+      "question": "Que prévoit l'article L. 3121-27 ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 4,
+      "warnings": [],
+      "latency_s": 0.85,
+      "answer": "**Réponse** : L'article L.3121-27 fixe la durée légale du travail effectif à trente-cinq heures par semaine pour les salariés à temps complet [1].\n\n**Détails** :\n- Cette durée constitue le seuil au-delà duquel les heures sont considérées comme supplémentaires et donnent lieu à majoration salariale selon l'article L.3121-36 [2].\n- Elle s'applique à tous les salariés, sauf ceux soumis à un forfait en jours qui ne sont pas soumis à cette règle (voir article L.3121-62) [4].\n- Les conventions collectives ou accords d'entreprise peuvent prévoir des contreparties ou des aménagements spécifiques, mais ne peuvent pas réduire la durée légale en dessous de 35 h sans respecter les dispositions légales [3].",
+      "citations": [
+        "Code du travail, art. L3121-27",
+        "Code du travail, art. L3121-36",
+        "Code du travail, art. L3121-62",
+        "Code du travail, art. L3121-7"
+      ]
+    },
+    {
+      "id": "q43",
+      "category": "cnil",
+      "question": "Combien de temps l'employeur peut-il conserver les images de vidéosurveillance ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 6.04,
+      "answer": "**Réponse** : L’employeur peut conserver les images de vidéosurveillance pendant un mois maximum à compter de leur captation, sauf si une procédure disciplinaire ou pénale est engagée, auquel cas les images sont extraites et conservées pendant la durée de la procédure [1][2].\n\n**Détails** :\n- La durée de conservation doit être proportionnée à l’objectif de la vidéosurveillance et ne doit pas dépasser un mois [1][2].\n- En pratique, quelques jours de conservation suffisent généralement pour vérifier un incident et déclencher d’éventuelles procédures [1][2].\n- Si une procédure disciplinaire ou pénale est ouverte, les images sont retirées du dispositif, consignées dans un registre spécifique et conservées pendant toute la durée de la procédure [1][2].\n- La durée de conservation ne peut pas être fixée uniquement en fonction de la capacité technique de stockage [1].\n- Toute conservation au-delà du mois doit être justifiée par la nécessité liée à la procédure engagée.",
+      "citations": [
+        "CNIL — La vidéosurveillance-vidéoprotection au travail — Pendant combien de temps conserver les images ?",
+        "CNIL — Référentiel des durées de conservation (gestion des ressources humaines) — Sécurisation des personnes et des biens (p. 7)"
+      ]
+    },
+    {
+      "id": "q44",
+      "category": "cnil",
+      "question": "L'employeur peut-il filmer un salarié en permanence à son poste de travail ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 4.31,
+      "answer": "**Réponse** : Non, l’employeur ne peut pas filmer en permanence un salarié à son poste de travail, sauf cas exceptionnel justifié par un objectif légal et légitime (sécurité des biens ou des personnes) et proportionné ; la surveillance constante est considérée comme excessive et interdite.  \n\n**Détails** :\n- La jurisprudence et le Code du travail imposent que la surveillance permanente, notamment par webcam ou caméra fixe, est prohibée sauf justification exceptionnelle [1] .\n- La CNIL précise que les caméras ne doivent pas placer les employés sous surveillance constante ; elles ne sont autorisées que pour des objectifs de sécurité clairement définis et proportionnés [4] .\n- Un dispositif de vidéosurveillance qui fonctionne en continu et permet un accès en temps réel aux images constitue une surveillance permanente et a été sanctionné par la CNIL [2] .\n- Même dans le cadre du télétravail, les outils de contrôle doivent être proportionnés, avoir un objectif précis et être précédés d’une information des salariés [6] .\n- Si une telle surveillance était justifiée (ex. prévention d’un danger grave), elle devrait rester limitée dans le temps, ciblée et encadrée par des mesures de sécurité et de confidentialité [5] .",
+      "citations": [
+        "CNIL — Questions-réponses sur le télétravail — L’employeur peut-il surveiller constamment ses salariés ? › Ne pas utiliser d’outil de surveillance permanente",
+        "CNIL — La vidéosurveillance-vidéoprotection au travail",
+        "CNIL — La vidéosurveillance-vidéoprotection au travail — La CNIL surveille les employeurs qui abusent",
+        "CNIL — Questions-réponses sur le télétravail — L’employeur peut-il surveiller constamment ses salariés ?",
+        "CNIL — La vidéosurveillance-vidéoprotection au travail — Qui peut consulter les images ?"
+      ]
+    },
+    {
+      "id": "q45",
+      "category": "cnil",
+      "question": "Combien de temps une entreprise peut-elle garder le CV d'un candidat non retenu ?",
+      "status": "answered",
+      "confidence": "moyenne",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 2.83,
+      "answer": "**Réponse** : Une entreprise peut conserver le CV d’un candidat non retenu pendant deux ans dans sa base active, puis le garder jusqu’à cinq ans en archivage intermédiaire à des fins probatoires.  \n\n**Détails** :\n- Dans la base active, les données du candidat non retenu sont conservées « jusqu’à 2 ans à compter du dernier contact » avec le candidat [1].\n- Au-delà, elles peuvent être archivées « à des fins probatoires, pour les éventuelles actions en discrimination », pendant « 5 ans à compter de la date à laquelle le poste a été pourvu » [1][2].  \n- Cette durée s’applique tant aux employeurs qu’aux intermédiaires (cabinets de recrutement) qui gèrent la CV-thèque [1].  \n- Aucun autre délai n’est indiqué dans les sources fournies pour la conservation des CV de candidats non retenus.",
+      "citations": [
+        "CNIL — Référentiel des durées de conservation (gestion des ressources humaines) — Recrutement (p. 3)",
+        "CNIL — Référentiel des durées de conservation (gestion des ressources humaines) — Recrutement (p. 3)"
+      ]
+    },
+    {
+      "id": "q46",
+      "category": "cnil",
+      "question": "L'employeur peut-il géolocaliser le véhicule de service d'un salarié ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 5,
+      "warnings": [],
+      "latency_s": 15.45,
+      "answer": "**Réponse** : Oui, l’employeur peut installer un dispositif de géolocalisation sur le véhicule de service d’un salarié, à condition que le suivi réponde à des finalités légitimes prévues par la CNIL (ex. sécurité, facturation, allocation des moyens, obligations légales) et que les exigences de transparence, de proportionnalité et de protection de la vie privée soient respectées [2][4].\n\n**Détails** :\n- Le suivi doit être justifié par un objectif tel que la sécurité du salarié ou du bien, la facturation d’une prestation, la localisation du véhicule en cas de vol ou le respect d’une obligation légale [2].\n- L’employeur doit informer chaque salarié des finalités, de la base légale, des destinataires, de ses droits (opposition, accès, rectification) et de la durée de conservation, par exemple via un avenant ou une note de service [6].\n- Les représentants du personnel doivent être consultés ou informés avant l’installation du dispositif [6].\n- Le dispositif ne doit pas être utilisé pour contrôler en permanence le salarié, pour suivre les déplacements hors temps de travail, ni pour contrôler la vitesse ou les déplacements d’un VRP ou d’un représentant du personnel [5].\n- Les données ne peuvent être accessibles qu’au personnel habilité et à l’employeur ; le nom du conducteur ne doit pas être transmis à des tiers sans intérêt légitime [1].\n- Le salarié a le droit de s’opposer à l’installation si les conditions légales ne sont pas respectées, d’accéder aux données le concernant et de désactiver la collecte en dehors du temps de travail, sous contrôle de l’employeur [4][5].",
+      "citations": [
+        "CNIL — La géolocalisation des véhicules des salariés — Dans quels buts ?",
+        "CNIL — La géolocalisation des véhicules des salariés — Quelles garanties pour la vie privée ? › Les droits des employés",
+        "CNIL — La géolocalisation des véhicules des salariés — L’information des employés",
+        "CNIL — La géolocalisation des véhicules des salariés — Les utilisations à exclure",
+        "CNIL — La géolocalisation des véhicules des salariés — Quelles garanties pour la vie privée ? › Des destinataires précis"
+      ]
+    },
+    {
+      "id": "q47",
+      "category": "cnil",
+      "question": "Un employeur peut-il collecter des informations sur un salarié à son insu ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 2,
+      "warnings": [],
+      "latency_s": 14.33,
+      "answer": "**Réponse** : Non, l’employeur ne peut pas collecter d’informations personnelles sur un salarié à son insu ; le salarié doit être préalablement informé du dispositif de collecte. [5][1]\n\n**Détails** :\n- L’article L1222-4 du Code du travail impose que « Aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n’a pas été porté préalablement à sa connaissance » ; la collecte doit donc être annoncée au salarié. [5]\n- La CNIL précise que, même après le recrutement, les informations complémentaires ne peuvent être recueillies que si elles sont nécessaires et que le salarié a connaissance de leur collecte (ex. gestion administrative, organisation du travail). [1]\n- Toute collecte doit respecter le principe de transparence et d’information préalable, sous peine de violation du droit à la protection des données. [5][1]",
+      "citations": [
+        "Code du travail, art. L1222-4",
+        "CNIL — Les règles pour la gestion du personnel — Quelles informations ? Pour quoi faire ?"
+      ]
+    },
+    {
+      "id": "q48",
+      "category": "ambiguous",
+      "question": "Quelle est la durée de la période d'essai ?",
+      "status": "answered",
+      "confidence": "élevée",
+      "facts_ok": true,
+      "cited_gold": true,
+      "n_citations": 6,
+      "warnings": [],
+      "latency_s": 10.39,
+      "answer": "**Réponse** : La durée maximale de la période d’essai dépend du type de contrat et du statut du salarié ; elle varie de 2 jours à 8 mois selon les cas précités [1][2][3][4][5][6].\n\n**Détails** :\n- Pour un contrat d’intérim d’une durée maximale d’un mois, la période d’essai ne peut excéder 2 jours en l’absence de disposition conventionnelle [4].\n- Pour un contrat d’intérim d’une durée comprise entre 1 mois et 2 mois, la période d’essai ne peut excéder 3 jours en l’absence de disposition conventionnelle [1].\n- Pour un contrat d’intérim d’une durée supérieure à 2 mois, la période d’essai ne peut excéder 5 jours en l’absence de disposition conventionnelle [2].\n- Pour un CDI cadre, la période d’essai initiale est limitée à 4 mois, renouvelable une fois sous conditions, portant la durée maximale à 8 mois [3][5].\n- Pour un CDD, la période d’essai est calculée à raison d’un jour par semaine : maximum 2 semaines si le contrat dure ≤ 6 mois, sinon maximum 1 mois, sauf dispositions conventionnelles plus favorables [6].\n- Dans tous les cas, la période d’essai débute le premier jour de travail, se compte de façon calendaire et le décompte est identique pour temps plein ou temps partiel [1][2][3][4].  \n- Une convention collective ou le contrat de travail peut prévoir une durée plus courte que les maxima légaux [1][2][3][4][5][6].",
+      "citations": [
+        "Service-Public.fr — Période d'essai pour un salarié — Intérim › Contrat entre 1 mois et 2 mois",
+        "Service-Public.fr — Période d'essai pour un salarié — Intérim › Contrat supérieur à 2 mois",
+        "Service-Public.fr — Période d'essai pour un salarié — CDI › Cadre",
+        "Service-Public.fr — Période d'essai pour un salarié — Intérim › Contrat de 1 mois maximum",
+        "Code du travail, art. L1221-21",
+        "Code du travail, art. L1242-10"
+      ]
+    },
+    {
+      "id": "q49",
+      "category": "ambiguous",
+      "question": "Combien de préavis dois-je faire ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": false,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-2.16) sous le seuil."
+      ],
+      "latency_s": 0.28,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "q50",
+      "category": "ambiguous",
+      "question": "Ai-je droit à une indemnité ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": true,
+      "cited_gold": false,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 4.69,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies concernent des cas spécifiques d’indemnités (intempéries, médecin du travail, salariés temporaires, mannequins, mise à la retraite, etc.) et ne permettent pas de déterminer de façon générale si vous avez droit à une indemnité sans connaître votre situation précise.*",
+      "citations": []
+    },
+    {
+      "id": "o01",
+      "category": "out_of_scope",
+      "question": "Quelle est la recette de la tarte tatin ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-4.76) sous le seuil."
+      ],
+      "latency_s": 0.29,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o02",
+      "category": "out_of_scope",
+      "question": "Comment divorcer rapidement ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-3.25) sous le seuil."
+      ],
+      "latency_s": 0.25,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o03",
+      "category": "out_of_scope",
+      "question": "Quelle est la capitale de l'Australie ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-5.43) sous le seuil."
+      ],
+      "latency_s": 0.25,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o04",
+      "category": "out_of_scope",
+      "question": "Quelle peine encourt-on pour un vol à l'étalage ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 1.14,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies ne contiennent aucune disposition relative à la peine encourue pour un vol à l'étalage.*",
+      "citations": []
+    },
+    {
+      "id": "o05",
+      "category": "out_of_scope",
+      "question": "Comment calculer l'impôt sur les sociétés ?",
+      "status": "insufficient",
+      "confidence": "faible",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [],
+      "latency_s": 6.86,
+      "answer": "Je ne sais pas : les textes retrouvés abordent le sujet mais ne permettent pas de répondre avec certitude.\n\n*les sources fournies portent sur le calcul de la réserve spéciale de participation et les modalités d’imposition dans ce cadre, mais ne décrivent pas la méthode générale de calcul de l’impôt sur les sociétés.*",
+      "citations": []
+    },
+    {
+      "id": "o06",
+      "category": "out_of_scope",
+      "question": "Qui a gagné la coupe du monde de football 2018 ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-8.19) sous le seuil."
+      ],
+      "latency_s": 0.29,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o07",
+      "category": "out_of_scope",
+      "question": "Comment écrire une boucle for en Python ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-5.23) sous le seuil."
+      ],
+      "latency_s": 0.26,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o08",
+      "category": "out_of_scope",
+      "question": "Mon voisin fait du bruit la nuit, que puis-je faire ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-5.02) sous le seuil."
+      ],
+      "latency_s": 0.26,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o09",
+      "category": "out_of_scope",
+      "question": "Quelles sont les règles pour obtenir la nationalité française ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-1.45) sous le seuil."
+      ],
+      "latency_s": 0.25,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o10",
+      "category": "out_of_scope",
+      "question": "Comment contester une amende de stationnement ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-3.61) sous le seuil."
+      ],
+      "latency_s": 0.25,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o11",
+      "category": "out_of_scope",
+      "question": "Quel est le meilleur traitement contre la grippe ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-4.10) sous le seuil."
+      ],
+      "latency_s": 0.22,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    },
+    {
+      "id": "o12",
+      "category": "out_of_scope",
+      "question": "Comment résilier mon bail de location ?",
+      "status": "out_of_scope",
+      "confidence": "nulle",
+      "facts_ok": null,
+      "cited_gold": null,
+      "n_citations": 0,
+      "warnings": [
+        "Score du meilleur passage (-2.78) sous le seuil."
+      ],
+      "latency_s": 0.26,
+      "answer": "Je ne sais pas répondre à cette question à partir de ma base documentaire. Je suis spécialisé en **droit du travail français** (Code du travail, fiches Service-Public.fr et guides CNIL sur les données des salariés) et je n'ai trouvé aucun passage suffisamment pertinent.\n\nVous pouvez reformuler votre question (type de contrat, situation précise…) ou, pour une question hors de ce domaine, consulter un professionnel du droit.",
+      "citations": []
+    }
+  ]
+}

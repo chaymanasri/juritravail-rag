@@ -1,0 +1,29 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "dim": 384,
+  "n_chunks": 14024,
+  "n_docs": 12160,
+  "by_source_type": {
+    "code": 10994,
+    "juri": 2613,
+    "cnil": 276,
+    "service_public": 141
+  },
+  "embedding_seconds": 2266.9,
+  "bm25_seconds": 7.9,
+  "built_at": "2026-12-05 21:52:52",
+  "chunking": {
+    "max_tokens": 380,
+    "overlap_tokens": 60,
+    "min_tokens": 25
+  },
+  "chunk_stats": {
+    "n_sections": 12251,
+    "n_chunks": 14024,
+    "tokens_mean": 205.8,
+    "tokens_median": 187.0,
+    "tokens_max": 427,
+    "articles_split": 876
+  },
+  "corpus_fingerprint": "22cfd57df4e24f3f"
+}

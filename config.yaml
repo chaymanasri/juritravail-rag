@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------------------
+# Configuration centrale du chatbot juridique (droit du travail) — RAG
+# Toute valeur peut être surchargée par variable d'environnement (voir .env.example)
+# ---------------------------------------------------------------------------
+
+paths:
+  sources: data/sources.yaml        # manifeste des sources (URL, type, licence)
+  raw_dir: data/raw                 # documents bruts téléchargés
+  chunks: data/processed/chunks.jsonl
+  index_dir: data/index             # index FAISS + BM25 + métadonnées
+  logs_dir: logs                    # journal des requêtes (JSONL)
+
+corpus:
+  # Ne garder que les articles en vigueur du Code du travail
+  legi_keep_states: [VIGUEUR]
+  # Parties du Code à indexer : L = législative, R/D = réglementaire
+  legi_prefixes: [L, R, D]
+  # Jurisprudence (Judilibre) : arrêts publiés au Bulletin de cette chambre, depuis cette année
+  juri_chamber: Chambre sociale
+  juri_min_year: 2015
+
+chunking:
+  max_tokens: 380                   # taille cible d'un chunk (tokens du modèle d'embedding)
+  overlap_tokens: 60                # chevauchement entre chunks consécutifs
+  min_tokens: 25                    # en dessous, le chunk est fusionné avec le précédent
+
+embeddings:
+  model: intfloat/multilingual-e5-small   # 118M params, 384 dims, rapide sur CPU
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  batch_size: 64
+  normalize: true
+
+retrieval:
+  bm25_top_k: 50                    # candidats lexicaux
+  dense_top_k: 50                   # candidats sémantiques
+  rrf_k: 60                         # constante Reciprocal Rank Fusion
+  fused_top_k: 30                   # candidats envoyés au re-ranker
+  final_top_k: 6                    # passages donnés au LLM
+  max_chunks_per_doc: 2             # diversité : au plus N chunks d'un même article / guide
+  min_code_injection_score: 0.0     # garantie « ≥ 2 articles du Code » : seulement si leur score rerank ≥ ce seuil
+
+reranker:
+  enabled: true
+  model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1   # cross-encoder multilingue (MS MARCO traduit)
+  batch_size: 32
+
+guardrails:
+  # Seuil sur le score du meilleur passage après re-ranking (logit du cross-encoder).
+  # En dessous => question jugée hors périmètre => « je ne sais pas ».
+  # Calibré sur eval/questions.jsonl (scripts/evaluate.py) : seuil volontairement orienté rappel,
+  # les cas limites étant rattrapés par le LLM (sortie NON_TROUVÉ). Voir rapport, §5.3.
+  min_rerank_score: -1.3
+  # Zone grise [min_rerank_score ; gray_zone_score[ : le LLM est appelé mais averti que les
+  # passages sont peu pertinents (il doit répondre NON_TROUVÉ s'ils ne répondent pas).
+  gray_zone_score: 1.5
+  # Seuil de repli si le re-ranker est désactivé (similarité cosinus e5)
+  min_dense_score: 0.80
+
+llm:
+  # backend : openai (toute API compatible OpenAI : Groq, OpenAI, Mistral, Ollama, LM Studio…),
+  #           hf (transformers local), extractive (aucun LLM, réponse = extraits cités)
+  backend: openai
+  # Groq a retiré llama-3.3-70b-versatile le 16/08/2026 ; remplaçant officiel : openai/gpt-oss-120b
+  model: openai/gpt-oss-120b
+  fallback_models: [openai/gpt-oss-20b]   # essayés si le modèle principal est retiré / introuvable
+  base_url: https://api.groq.com/openai/v1
+  temperature: 0.0                  # décodage glouton : fidélité maximale et évaluation reproductible
+  max_tokens: 900
+  timeout: 60
+  max_retries: 6                    # relances (délai exponentiel, respecte Retry-After) sur erreurs 429 / 5xx
+  # Modèle local pour le backend hf
+  hf_model: Qwen/Qwen2.5-3B-Instruct
+  hf_load_in_4bit: true             # uniquement si GPU CUDA disponible
+
+conversation:
+  history_turns: 3                  # nombre d'échanges utilisés pour reformuler la question

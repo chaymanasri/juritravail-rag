@@ -1,0 +1,36 @@
+# Environnements & secrets
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Données brutes (re-téléchargeables via scripts/download_sources.py)
+data/raw/
+data/processed/
+
+# Index expérimentaux (ablation de modèles d'embedding)
+data/index_*/
+
+# Journaux d'exécution
+logs/
+
+# Divers
+.DS_Store
+*.log
+docs/report/*.aux
+
+# Configuration locale de l’IDE / agent
+.claude/
+
+rapport/build/node_modules/
+
+# Fichiers temporaires de Word
+~$*
+
+# Rapport (non publié sur GitHub)
+Rapport_Final_*
+rapport/
+docs/report/

@@ -1,0 +1,25 @@
+# Dépendances principales (versions testées). Python 3.10 – 3.12.
+# Sur une machine SANS GPU, installer d'abord torch en version CPU (beaucoup plus léger) :
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+transformers>=4.45
+sentence-transformers>=3.2
+faiss-cpu>=1.8
+bm25s>=0.2.5
+PyStemmer>=2.2
+pandas>=2.1
+pyarrow>=15
+pymupdf>=1.24
+beautifulsoup4>=4.12
+lxml>=5.0
+requests>=2.31
+pyyaml>=6.0
+python-dotenv>=1.0
+openai>=1.40
+streamlit>=1.38
+matplotlib>=3.8
+tqdm>=4.66
+pytest>=8.0
+
+# Optionnel — backend "hf" (LLM local via transformers) :
+#   pip install accelerate bitsandbytes

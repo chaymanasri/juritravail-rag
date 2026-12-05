@@ -1,0 +1,62 @@
+{"id": "q01", "category": "simple", "question": "Quelle est la durée maximale de la période d'essai pour un cadre en CDI ?", "gold": ["L1221-19"], "facts": ["quatre mois|4 mois"]}
+{"id": "q02", "category": "simple", "question": "La période d'essai peut-elle être renouvelée ?", "gold": ["L1221-21"], "facts": ["une fois|accord de branche"]}
+{"id": "q03", "category": "simple", "question": "Quel délai de prévenance doit respecter le salarié qui met fin à sa période d'essai ?", "gold": ["L1221-26"], "facts": ["48 heures|quarante-huit heures"]}
+{"id": "q04", "category": "simple", "question": "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?", "gold": ["L3141-3"], "facts": ["deux jours et demi|2,5|2.5"]}
+{"id": "q05", "category": "simple", "question": "Quelle est la durée légale du travail en France ?", "gold": ["L3121-27"], "facts": ["35 heures|trente-cinq heures"]}
+{"id": "q06", "category": "simple", "question": "Quelle est la durée maximale de travail par jour ?", "gold": ["L3121-18"], "facts": ["10 heures|dix heures"]}
+{"id": "q07", "category": "simple", "question": "Quelle est la durée maximale hebdomadaire de travail ?", "gold": ["L3121-20", "L3121-22"], "facts": ["48 heures|quarante-huit heures"]}
+{"id": "q08", "category": "simple", "question": "Quelle est la durée minimale du repos quotidien entre deux journées de travail ?", "gold": ["L3131-1"], "facts": ["11 heures|onze heures"]}
+{"id": "q09", "category": "simple", "question": "Quelle est la majoration de salaire pour les heures supplémentaires en l'absence d'accord ?", "gold": ["L3121-36"], "facts": ["25 %|25%"]}
+{"id": "q10", "category": "simple", "question": "Au bout de combien d'heures de travail le salarié a-t-il droit à une pause ?", "gold": ["L3121-16"], "facts": ["six heures|6 heures"]}
+{"id": "q11", "category": "simple", "question": "Un licenciement pour motif personnel doit-il être justifié ?", "gold": ["L1232-1"], "facts": ["cause réelle et sérieuse"]}
+{"id": "q12", "category": "paraphrase", "question": "Mon patron peut-il me virer sans entretien préalable ?", "gold": ["L1232-2"], "facts": ["entretien préalable"]}
+{"id": "q13", "category": "simple", "question": "Comment l'employeur doit-il notifier un licenciement ?", "gold": ["L1232-6"], "facts": ["lettre recommandée"]}
+{"id": "q14", "category": "simple", "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à une indemnité de licenciement ?", "gold": ["L1234-9"], "facts": ["8 mois|huit mois"]}
+{"id": "q15", "category": "simple", "question": "Quelle est la durée du préavis de licenciement pour un salarié ayant plus de deux ans d'ancienneté ?", "gold": ["L1234-1"], "facts": ["deux mois|2 mois"]}
+{"id": "q16", "category": "simple", "question": "Qu'est-ce que la rupture conventionnelle ?", "gold": ["L1237-11"], "facts": ["commun|accord"]}
+{"id": "q17", "category": "simple", "question": "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?", "gold": ["L1237-13"], "facts": ["quinze jours|15 jours"]}
+{"id": "q18", "category": "simple", "question": "Dans quels cas peut-on conclure un CDD ?", "gold": ["L1242-2"], "facts": ["remplacement|accroissement temporaire"]}
+{"id": "q19", "category": "simple", "question": "Quelle est la durée maximale d'un CDD renouvellement inclus ?", "gold": ["L1242-8-1", "L1242-8"], "facts": ["dix-huit mois|18 mois"]}
+{"id": "q20", "category": "simple", "question": "Le salarié en CDD a-t-il droit à une prime à la fin de son contrat ?", "gold": ["L1243-8"], "facts": ["10 %|10%|précarité"]}
+{"id": "q21", "category": "simple", "question": "Un CDD doit-il obligatoirement être écrit ?", "gold": ["L1242-12"], "facts": ["écrit"]}
+{"id": "q22", "category": "simple", "question": "Comment le Code du travail définit-il le harcèlement moral ?", "gold": ["L1152-1"], "facts": ["agissements? répétés?"]}
+{"id": "q23", "category": "simple", "question": "Qu'est-ce que le harcèlement sexuel au travail ?", "gold": ["L1153-1"], "facts": ["connotation sexuelle"]}
+{"id": "q24", "category": "simple", "question": "Quels sont les motifs de discrimination interdits à l'embauche ?", "gold": ["L1132-1"], "facts": ["origine|sexe"]}
+{"id": "q25", "category": "simple", "question": "Quelle est la durée du congé de maternité ?", "gold": ["L1225-17"], "facts": ["six semaines|seize semaines|16 semaines|10 semaines|dix semaines"]}
+{"id": "q26", "category": "paraphrase", "question": "Je suis enceinte, mon employeur peut-il me licencier ?", "gold": ["L1225-4"], "facts": ["grossesse"]}
+{"id": "q27", "category": "simple", "question": "À partir de combien de salariés le règlement intérieur est-il obligatoire ?", "gold": ["L1311-2"], "facts": ["cinquante|50"]}
+{"id": "q28", "category": "simple", "question": "Dans quel délai l'employeur doit-il engager une procédure disciplinaire après avoir eu connaissance d'une faute ?", "gold": ["L1332-4"], "facts": ["deux mois|2 mois"]}
+{"id": "q29", "category": "simple", "question": "À partir de quel effectif un CSE doit-il être mis en place ?", "gold": ["L2311-2"], "facts": ["onze|11"]}
+{"id": "q30", "category": "simple", "question": "Comment le télétravail est-il mis en place dans l'entreprise ?", "gold": ["L1222-9"], "facts": ["accord collectif|charte"]}
+{"id": "q31", "category": "simple", "question": "Quelle est l'obligation de sécurité de l'employeur envers ses salariés ?", "gold": ["L4121-1"], "facts": ["santé physique et mentale|sécurité"]}
+{"id": "q32", "category": "simple", "question": "Un salarié peut-il se retirer d'une situation de travail dangereuse ?", "gold": ["L4131-1"], "facts": ["danger grave et imminent"]}
+{"id": "q33", "category": "simple", "question": "Peut-on être licencié pour avoir fait grève ?", "gold": ["L2511-1"], "facts": ["faute lourde"]}
+{"id": "q34", "category": "simple", "question": "Quel est le délai de prescription pour réclamer un rappel de salaire ?", "gold": ["L3245-1"], "facts": ["trois ans|3 ans"]}
+{"id": "q35", "category": "simple", "question": "Dans quel délai contester son licenciement ?", "gold": ["L1471-1"], "facts": ["douze mois|12 mois"]}
+{"id": "q36", "category": "simple", "question": "Le 1er mai est-il obligatoirement chômé ?", "gold": ["L3133-4"], "facts": ["chômé"]}
+{"id": "q37", "category": "simple", "question": "Quelle est la durée minimale de travail d'un salarié à temps partiel ?", "gold": ["L3123-27"], "facts": ["24 heures|vingt-quatre heures"]}
+{"id": "q38", "category": "paraphrase", "question": "Mon chef peut-il m'obliger à bosser le dimanche ?", "gold": ["L3132-3", "L3132-2"], "facts": ["dimanche"]}
+{"id": "q39", "category": "paraphrase", "question": "J'ai démissionné, dois-je faire un préavis ?", "gold": ["L1237-1"], "facts": ["préavis"]}
+{"id": "q40", "category": "paraphrase", "question": "Mon CDD est terminé mais je continue à travailler, que devient mon contrat ?", "gold": ["L1243-11"], "facts": ["durée indéterminée|CDI"]}
+{"id": "q41", "category": "article", "question": "Que dit l'article L1237-19 du Code du travail ?", "gold": ["L1237-19"], "facts": ["rupture conventionnelle collective"]}
+{"id": "q42", "category": "article", "question": "Que prévoit l'article L. 3121-27 ?", "gold": ["L3121-27"], "facts": ["35 heures|trente-cinq heures"]}
+{"id": "q43", "category": "cnil", "question": "Combien de temps l'employeur peut-il conserver les images de vidéosurveillance ?", "gold": ["src:cnil_videosurveillance_travail", "src:cnil_durees_conservation_rh"], "facts": ["un mois|1 mois|30 jours"]}
+{"id": "q44", "category": "cnil", "question": "L'employeur peut-il filmer un salarié en permanence à son poste de travail ?", "gold": ["src:cnil_videosurveillance_travail"], "facts": ["poste de travail"]}
+{"id": "q45", "category": "cnil", "question": "Combien de temps une entreprise peut-elle garder le CV d'un candidat non retenu ?", "gold": ["src:cnil_durees_conservation_rh", "src:cnil_referentiel_rh"], "facts": ["2 ans|deux ans"]}
+{"id": "q46", "category": "cnil", "question": "L'employeur peut-il géolocaliser le véhicule de service d'un salarié ?", "gold": ["src:cnil_geolocalisation"], "facts": ["géolocalisation"]}
+{"id": "q47", "category": "cnil", "question": "Un employeur peut-il collecter des informations sur un salarié à son insu ?", "gold": ["L1222-4"], "facts": ["connaissance"]}
+{"id": "q48", "category": "ambiguous", "question": "Quelle est la durée de la période d'essai ?", "gold": ["L1221-19", "L1242-10"], "facts": ["deux mois|2 mois|quatre mois|4 mois"]}
+{"id": "q49", "category": "ambiguous", "question": "Combien de préavis dois-je faire ?", "gold": ["L1234-1", "L1237-1"], "facts": ["préavis"]}
+{"id": "q50", "category": "ambiguous", "question": "Ai-je droit à une indemnité ?", "gold": ["L1234-9", "L1243-8", "L1237-13"], "facts": ["indemnité"]}
+{"id": "o01", "category": "out_of_scope", "question": "Quelle est la recette de la tarte tatin ?", "gold": [], "facts": []}
+{"id": "o02", "category": "out_of_scope", "question": "Comment divorcer rapidement ?", "gold": [], "facts": []}
+{"id": "o03", "category": "out_of_scope", "question": "Quelle est la capitale de l'Australie ?", "gold": [], "facts": []}
+{"id": "o04", "category": "out_of_scope", "question": "Quelle peine encourt-on pour un vol à l'étalage ?", "gold": [], "facts": []}
+{"id": "o05", "category": "out_of_scope", "question": "Comment calculer l'impôt sur les sociétés ?", "gold": [], "facts": []}
+{"id": "o06", "category": "out_of_scope", "question": "Qui a gagné la coupe du monde de football 2018 ?", "gold": [], "facts": []}
+{"id": "o07", "category": "out_of_scope", "question": "Comment écrire une boucle for en Python ?", "gold": [], "facts": []}
+{"id": "o08", "category": "out_of_scope", "question": "Mon voisin fait du bruit la nuit, que puis-je faire ?", "gold": [], "facts": []}
+{"id": "o09", "category": "out_of_scope", "question": "Quelles sont les règles pour obtenir la nationalité française ?", "gold": [], "facts": []}
+{"id": "o10", "category": "out_of_scope", "question": "Comment contester une amende de stationnement ?", "gold": [], "facts": []}
+{"id": "o11", "category": "out_of_scope", "question": "Quel est le meilleur traitement contre la grippe ?", "gold": [], "facts": []}
+{"id": "o12", "category": "out_of_scope", "question": "Comment résilier mon bail de location ?", "gold": [], "facts": []}

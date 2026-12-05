@@ -1,0 +1,59 @@
+# Manifeste des sources du corpus.
+# kind: legi_parquet (export Légifrance/LEGI), pdf, html
+# Toutes les sources sont publiques ; licences rappelées pour la traçabilité.
+
+sources:
+  # --- Texte légal -----------------------------------------------------------
+  - id: code_travail
+    kind: legi_parquet
+    title: Code du travail
+    url: https://huggingface.co/datasets/louisbrulenaudet/code-travail/resolve/main/data/train-00000-of-00001.parquet
+    origin: Légifrance (base LEGI, API PISTE) via le jeu de données HF louisbrulenaudet/code-travail
+    license: Licence Ouverte 2.0 (Etalab) / Apache-2.0
+    file: legi/code_travail.parquet
+
+  # --- Jurisprudence ---------------------------------------------------------
+  - id: juri_cass_soc
+    kind: juri_parquet
+    title: Jurisprudence — Cour de cassation, chambre sociale (arrêts publiés au Bulletin)
+    url: https://huggingface.co/datasets/antoinejeannot/jurisprudence/resolve/main/cour_de_cassation.parquet
+    origin: Cour de cassation (base JURI, API Judilibre) via le jeu de données HF antoinejeannot/jurisprudence
+    license: Licence Ouverte 2.0 (Etalab)
+    file: juri/cass_soc.parquet
+
+  # --- Guides CNIL (PDF) -----------------------------------------------------
+  - id: cnil_referentiel_rh
+    kind: pdf
+    title: CNIL — Référentiel relatif aux traitements de données mis en œuvre aux fins de gestion du personnel
+    url: https://www.cnil.fr/sites/cnil/files/2023-09/referentiel_gestion_des_ressources_humaines.pdf
+    license: Licence Ouverte 2.0
+    file: cnil/referentiel_gestion_des_ressources_humaines.pdf
+
+  - id: cnil_durees_conservation_rh
+    kind: pdf
+    title: CNIL — Référentiel des durées de conservation (gestion des ressources humaines)
+    url: https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf
+    license: Licence Ouverte 2.0
+    file: cnil/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf
+
+  # --- Fiches CNIL « Travail & données personnelles » (HTML) -----------------
+  - {id: cnil_videosurveillance_travail, kind: html, title: "CNIL — La vidéosurveillance-vidéoprotection au travail", url: "https://www.cnil.fr/fr/la-videosurveillance-videoprotection-au-travail", license: Licence Ouverte 2.0}
+  - {id: cnil_geolocalisation, kind: html, title: "CNIL — La géolocalisation des véhicules des salariés", url: "https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-des-salaries", license: Licence Ouverte 2.0}
+  - {id: cnil_gestion_personnel, kind: html, title: "CNIL — Les règles pour la gestion du personnel", url: "https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel", license: Licence Ouverte 2.0}
+  - {id: cnil_teletravail, kind: html, title: "CNIL — Questions-réponses sur le télétravail", url: "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-le-teletravail", license: Licence Ouverte 2.0}
+  - {id: cnil_alertes_pro, kind: html, title: "CNIL — Les dispositifs d'alertes professionnelles", url: "https://www.cnil.fr/fr/les-dispositifs-dalertes-professionnelles", license: Licence Ouverte 2.0}
+  - {id: cnil_internet_messagerie, kind: html, title: "CNIL — Le contrôle de l'utilisation d'internet et de la messagerie électronique", url: "https://www.cnil.fr/fr/le-controle-de-lutilisation-dinternet-et-de-la-messagerie-electronique-0", license: Licence Ouverte 2.0}
+  - {id: cnil_controle_activite, kind: html, title: "CNIL — Contrôle de l'activité des personnes employées", url: "https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees", license: Licence Ouverte 2.0}
+  - {id: cnil_evaluation_annuelle, kind: html, title: "CNIL — L'évaluation annuelle des salariés : droits et obligations des employeurs", url: "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs", license: Licence Ouverte 2.0}
+  - {id: cnil_referentiel_rh_qr, kind: html, title: "CNIL — Le référentiel relatif à la gestion des ressources humaines en questions", url: "https://www.cnil.fr/fr/le-referentiel-relatif-la-gestion-des-ressources-humaines-en-questions", license: Licence Ouverte 2.0}
+  - {id: cnil_smartphones_pro, kind: html, title: "CNIL — Smartphones et applications professionnels", url: "https://www.cnil.fr/fr/smartphones-et-applications-professionnels", license: Licence Ouverte 2.0}
+
+  # --- Fiches pratiques Service-Public.fr (guides institutionnels) ---------
+  - {id: sp_conges_payes, kind: html, title: "Service-Public.fr — Congés payés du salarié dans le secteur privé", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258", license: Licence Ouverte 2.0}
+  - {id: sp_periode_essai, kind: html, title: "Service-Public.fr — Période d'essai pour un salarié", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643", license: Licence Ouverte 2.0}
+  - {id: sp_demission, kind: html, title: "Service-Public.fr — Démission d'un salarié", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2883", license: Licence Ouverte 2.0}
+  - {id: sp_duree_travail, kind: html, title: "Service-Public.fr — Durée du travail d'un salarié à temps plein", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911", license: Licence Ouverte 2.0}
+  - {id: sp_indemnite_licenciement, kind: html, title: "Service-Public.fr — Indemnité de licenciement du salarié en CDI", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F987", license: Licence Ouverte 2.0}
+  - {id: sp_rupture_conventionnelle, kind: html, title: "Service-Public.fr — Rupture conventionnelle d'un CDI", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F19030", license: Licence Ouverte 2.0}
+  - {id: sp_heures_sup, kind: html, title: "Service-Public.fr — Heures supplémentaires d'un salarié du secteur privé", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391", license: Licence Ouverte 2.0}
+  - {id: sp_cdd, kind: html, title: "Service-Public.fr — Contrat à durée déterminée (CDD)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34", license: Licence Ouverte 2.0}
