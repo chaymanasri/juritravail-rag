@@ -165,7 +165,7 @@ et 83 % des questions hors sujet sont refusées *sans appel au LLM* ; les cas li
 Les 6 refus de gpt-oss-120b viennent tous de la recherche (article attendu absent du contexte ou mal classé)
 ou de questions trop vagues ; le modèle 3B refuse en plus 7 questions par excès de prudence.
 
-Détails, figures et analyse des erreurs : rapport, chapitres 7 et 8. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
+Détails, figures et analyse des erreurs : rapport, chapitres 7 et 9. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
 
 ## 7. Limites connues
 
