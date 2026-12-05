@@ -22,15 +22,12 @@ question sort de son périmètre, il répond qu'il ne sait pas — **sans même 
 
 ## 1. Architecture
 
-![Architecture](docs/report/figures/architecture.svg)
+![Architecture](docs/architecture.svg)
 
 ```
 question ─► reformulation (si suivi) ─► expansion lexicale ─► BM25 ∥ dense ∥ article exact
          ─► fusion RRF (30) ─► cross-encoder ─► diversité ─► garde-fou ─► LLM ─► vérif. citations ─► réponse
 ```
-
-Le détail des choix (modèles, paramètres, justifications) est dans le **rapport** :
-[`docs/report/rapport.pdf`](docs/report/rapport.pdf).
 
 ## 2. Structure du dépôt
 
@@ -40,7 +37,7 @@ Le détail des choix (modèles, paramètres, justifications) est dans le **rappo
 ├── data/
 │   ├── sources.yaml            # manifeste des sources (URL, licence)
 │   └── index/                  # index prêt à l'emploi (FAISS + BM25 + chunks) — versionné
-├── docs/report/                # rapport.pdf, modèle HTML, figures, build_pdf.sh
+├── docs/architecture.svg       # schéma de l'architecture
 ├── notebooks/demo.ipynb        # démonstration exécutée pas à pas (sans clé API ni GPU)
 ├── eval/
 │   ├── questions.jsonl         # 62 questions annotées (articles attendus, faits attendus)
@@ -129,7 +126,6 @@ python scripts/evaluate.py                # ablation du retrieval + calibration 
 python scripts/evaluate.py --generation   # + évaluation bout en bout avec le LLM configuré
 python scripts/make_dialogues.py          # régénère eval/dialogues.md
 pytest -q                                 # tests unitaires
-./docs/report/build_pdf.sh                # régénère le rapport PDF avec les derniers résultats
 ```
 
 ## 6. Résultats (extrait)
@@ -165,7 +161,7 @@ et 83 % des questions hors sujet sont refusées *sans appel au LLM* ; les cas li
 Les 6 refus de gpt-oss-120b viennent tous de la recherche (article attendu absent du contexte ou mal classé)
 ou de questions trop vagues ; le modèle 3B refuse en plus 7 questions par excès de prudence.
 
-Détails, figures et analyse des erreurs : rapport, § 5. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
+Résultats détaillés : dossier `eval/`. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
 
 ## 7. Limites connues
 
