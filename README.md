@@ -29,6 +29,9 @@ question ─► reformulation (si suivi) ─► expansion lexicale ─► BM25 �
          ─► fusion RRF (30) ─► cross-encoder ─► diversité ─► garde-fou ─► LLM ─► vérif. citations ─► réponse
 ```
 
+Le détail des choix (modèles, paramètres, justifications) est dans le **rapport** :
+[`Rapport_Final_RAG_Chaima_Nassri.pdf`](Rapport_Final_RAG_Chaima_Nassri.pdf).
+
 ## 2. Structure du dépôt
 
 ```
@@ -38,6 +41,7 @@ question ─► reformulation (si suivi) ─► expansion lexicale ─► BM25 �
 │   ├── sources.yaml            # manifeste des sources (URL, licence)
 │   └── index/                  # index prêt à l'emploi (FAISS + BM25 + chunks) — versionné
 ├── docs/architecture.svg       # schéma de l'architecture
+├── Rapport_Final_RAG_Chaima_Nassri.pdf  # rapport du projet
 ├── notebooks/demo.ipynb        # démonstration exécutée pas à pas (sans clé API ni GPU)
 ├── eval/
 │   ├── questions.jsonl         # 62 questions annotées (articles attendus, faits attendus)
@@ -161,7 +165,7 @@ et 83 % des questions hors sujet sont refusées *sans appel au LLM* ; les cas li
 Les 6 refus de gpt-oss-120b viennent tous de la recherche (article attendu absent du contexte ou mal classé)
 ou de questions trop vagues ; le modèle 3B refuse en plus 7 questions par excès de prudence.
 
-Résultats détaillés : dossier `eval/`. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
+Détails, figures et analyse des erreurs : rapport, chapitres 7 et 8. Exemples de conversations : `eval/dialogues.md` (gpt-oss-120b) et `eval/dialogues_qwen3b.md` (modèle local).
 
 ## 7. Limites connues
 
